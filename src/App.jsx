@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 
-const API_BASE_URL = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+const API_BASE_URL = (import.meta.env.API_URL || '').replace(/\/$/, '');
 
 async function api(path, token, options = {}) {
   const headers = {
